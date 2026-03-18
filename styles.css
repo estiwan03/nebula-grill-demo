@@ -696,20 +696,72 @@ footer {
 /* ===========================
    RESPONSIVE
    =========================== */
+
+/* Ocultar cursor personalizado en pantallas táctiles */
+@media (hover: none) and (pointer: coarse) {
+  .cursor, .cursor-ring { display: none; }
+  body { cursor: auto; }
+  .nav-cta, .tab-btn, .btn-primary,
+  .btn-whatsapp, .menu-item { cursor: pointer; }
+}
+
+@media (max-width: 900px) {
+  .about-content { padding: 4rem 3rem; }
+  .reservations { gap: 4rem; padding: 6rem 3rem; }
+  .experience { padding: 6rem 3rem; }
+  .menu-section { padding: 6rem 3rem; }
+}
+
 @media (max-width: 768px) {
+  /* NAV */
   nav { padding: 1.2rem 1.5rem; }
   nav.scrolled { padding: 0.8rem 1.5rem; }
   .nav-links { display: none; }
+
+  /* HERO */
   .hero { padding: 0 1.5rem 4rem; }
+  .hero-scroll { display: none; }
+  .hero-actions { flex-direction: column; align-items: flex-start; gap: 1.2rem; }
+  .btn-primary { width: 100%; text-align: center; padding: 1rem 0; }
+
+  /* NOSOTROS */
   .about { grid-template-columns: 1fr; }
-  .about-visual { min-height: 300px; }
+  .about-visual { min-height: 260px; }
+  .about-orb { width: 200px; height: 200px; }
+  .about-orb::before { width: 260px; height: 260px; }
+  .about-orb::after  { width: 310px; height: 310px; }
+  .about-orb-year { font-size: 3.5rem; }
   .about-content { padding: 3rem 1.5rem; }
-  .menu-section { padding: 5rem 1.5rem; }
-  .menu-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
-  .menu-header p { text-align: left; }
+  .about-content p { max-width: 100%; }
+  .about-stats { gap: 1.5rem; }
+
+  /* MENÚ */
+  .menu-section { padding: 4rem 1.5rem; }
+  .menu-header { flex-direction: column; align-items: flex-start; gap: 1rem; margin-bottom: 3rem; }
+  .menu-header p { text-align: left; max-width: 100%; }
+  .menu-tabs { overflow-x: auto; white-space: nowrap; padding-bottom: 0; }
+  .tab-btn { margin-right: 1.2rem; font-size: 0.68rem; }
+  .menu-item { padding: 1.4rem 0; }
+  .menu-item-name { font-size: 1.1rem; }
+  .menu-item-desc { margin-left: 0; margin-top: 0.5rem; font-size: 0.75rem; }
+  .menu-item-left { flex-direction: column; gap: 0.2rem; }
+  .menu-item-num { display: none; }
+  .menu-item-price { padding-left: 0.5rem; font-size: 1rem; }
+
+  /* EXPERIENCIA */
+  .experience { padding: 4rem 1.5rem; }
   .exp-grid { grid-template-columns: 1fr; }
-  .exp-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.06); padding: 3rem 1.5rem; }
-  .reservations { grid-template-columns: 1fr; padding: 5rem 1.5rem; gap: 3rem; }
-  footer { grid-template-columns: 1fr; padding: 3rem 1.5rem; gap: 2.5rem; }
+  .exp-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.06); padding: 2.5rem 0; }
+  .exp-item:last-child { border-bottom: none; }
+  .exp-num { font-size: 3.5rem; margin-bottom: 1rem; }
+
+  /* RESERVACIONES */
+  .reservations { grid-template-columns: 1fr; padding: 4rem 1.5rem; gap: 2.5rem; }
+  .res-content h2 { font-size: 2.5rem; }
+  .btn-whatsapp { width: 100%; justify-content: center; padding: 1.1rem 1.5rem; font-size: 0.72rem; }
+
+  /* FOOTER */
+  footer { grid-template-columns: 1fr; padding: 3rem 1.5rem; gap: 2rem; }
   .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
+  .footer-credit { text-align: center; }
 }
