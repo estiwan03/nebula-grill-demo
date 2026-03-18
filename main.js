@@ -1,9 +1,9 @@
 // ===========================
-// NEBULA GRILL — JavaScript
-// Raúl Chaparro · raulchape03@gmail.com
+// NEBULA GRILL - JavaScript
+// Raul Chaparro - raulchape03@gmail.com
 // ===========================
 
-// === CURSOR PERSONALIZADO ===
+// === CURSOR PERSONALIZADO (solo escritorio) ===
 const cursor = document.getElementById('cursor');
 const ring = document.getElementById('cursorRing');
 let mx = 0, my = 0, rx = 0, ry = 0;
@@ -30,19 +30,13 @@ window.addEventListener('scroll', () => {
   nav.classList.toggle('scrolled', window.scrollY > 50);
 });
 
-// === PARTÍCULAS ANIMADAS ===
+// === PARTICULAS ANIMADAS ===
 const pc = document.getElementById('particles');
 for (let i = 0; i < 20; i++) {
   const p = document.createElement('div');
   p.className = 'particle';
   const size = Math.random() * 3 + 1;
-  p.style.cssText = `
-    width: ${size}px;
-    height: ${size}px;
-    left: ${Math.random() * 100}%;
-    animation-duration: ${Math.random() * 15 + 10}s;
-    animation-delay: ${Math.random() * 10}s;
-  `;
+  p.style.cssText = 'width:' + size + 'px;height:' + size + 'px;left:' + (Math.random() * 100) + '%;animation-duration:' + (Math.random() * 15 + 10) + 's;animation-delay:' + (Math.random() * 10) + 's;';
   pc.appendChild(p);
 }
 
@@ -55,7 +49,7 @@ const observer = new IntersectionObserver(entries => {
 }, { threshold: 0.12 });
 reveals.forEach(r => observer.observe(r));
 
-// === PESTAÑAS DEL MENÚ ===
+// === PESTANAS DEL MENU ===
 document.querySelectorAll('.tab-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
@@ -65,11 +59,11 @@ document.querySelectorAll('.tab-btn').forEach(btn => {
   });
 });
 
-// === BOTÓN WHATSAPP ===
-// IMPORTANTE: Reemplaza este número con el número real del restaurante cliente
+// === BOTON WHATSAPP ===
+// IMPORTANTE: Reemplaza 57XXXXXXXXXX con el numero real del restaurante (sin + ni espacios)
 const WHATSAPP_NUMBER = '57XXXXXXXXXX';
 
 document.getElementById('btnWhatsapp').addEventListener('click', () => {
-  const mensaje = '¡Hola Nebula Grill! 🌌 Quiero hacer una reserva.\n\nPor favor indíquenme disponibilidad. ¡Gracias!';
-  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensaje)}`, '_blank');
+  const mensaje = 'Hola Nebula Grill! Quiero hacer una reserva. Por favor indicame disponibilidad. Gracias!';
+  window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(mensaje), '_blank');
 });
