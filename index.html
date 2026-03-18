@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nebula Grill — Restaurante Temático</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAVEGACIÓN -->
+  <nav id="nav">
+    <a href="#" class="nav-logo">Nebula</a>
+    <ul class="nav-links">
+      <li><a href="#about">Nosotros</a></li>
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#experience">Experiencia</a></li>
+      <li><a href="#reservations">Reservas</a></li>
+    </ul>
+    <button class="nav-cta">Reservar mesa</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="particles" id="particles"></div>
+    <p class="hero-eyebrow">Restaurante temático · Bogotá, Colombia</p>
+    <h1 class="hero-title">Una noche<br><em>entre estrellas</em></h1>
+    <p class="hero-desc">Gastronomía de autor en un universo propio. Cada plato es un viaje, cada visita una experiencia que no olvidarás.</p>
+    <div class="hero-actions">
+      <button class="btn-primary">Reservar ahora</button>
+      <a href="#menu" class="btn-ghost"><span></span> Ver menú</a>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <p class="hero-scroll-text">Scroll</p>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="about" id="about">
+    <div class="about-visual">
+      <div class="about-orb">
+        <div class="about-orb-text">
+          <div class="about-orb-year">2019</div>
+          <div class="about-orb-sub">Fundado</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <div class="section-tag">Nuestra historia</div>
+      <h2>Donde la cocina<br>encuentra el <em>cosmos</em></h2>
+      <p>Nebula Grill nació de un sueño: crear un espacio donde la alta cocina y la ambientación inmersiva se fusionen en algo único. Cada rincón del restaurante fue diseñado para transportarte.</p>
+      <p>Nuestro chef, con formación en Madrid y Ciudad de México, reimagina ingredientes colombianos bajo una perspectiva cósmica. El resultado es una carta que sorprende en cada temporada.</p>
+      <div class="about-stats">
+        <div><div class="stat-num">4.9</div><div class="stat-label">Calificación</div></div>
+        <div><div class="stat-num">38+</div><div class="stat-label">Platos únicos</div></div>
+        <div><div class="stat-num">6</div><div class="stat-label">Años abiertos</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENÚ -->
+  <section class="menu-section" id="menu">
+    <div class="menu-header reveal">
+      <h2>Nuestra<br><em>carta</em></h2>
+      <p>Ingredientes de temporada seleccionados por nuestro chef. La carta rota cada tres meses.</p>
+    </div>
+    <div class="menu-tabs reveal">
+      <button class="tab-btn active" data-tab="entradas">Entradas</button>
+      <button class="tab-btn" data-tab="principales">Principales</button>
+      <button class="tab-btn" data-tab="postres">Postres</button>
+      <button class="tab-btn" data-tab="bebidas">Bebidas</button>
+    </div>
+
+    <div class="menu-content active" id="entradas">
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">01</span><div class="menu-item-inner"><span class="menu-item-name">Cometa Ceviche</span><span class="menu-item-desc">Camarón tigre, leche de tigre de maracuyá, aguacate cremoso, chips de plátano verde</span></div></div>
+          <span class="menu-item-price">$29.000</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">02</span><div class="menu-item-inner"><span class="menu-item-name">Nebula Bruschetta</span><span class="menu-item-desc">Pan de masa madre, tomate confitado, prosciutto, reducción de aceto balsámico</span></div></div>
+          <span class="menu-item-price">$22.000</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">03</span><div class="menu-item-inner"><span class="menu-item-name">Órbita de Pulpo</span><span class="menu-item-desc">Pulpo a la brasa, puré de papa criolla ahumada, aceite de ají amarillo, microgreens</span></div></div>
+          <span class="menu-item-price">$38.000</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">04</span><div class="menu-item-inner"><span class="menu-item-name">Sopa del Universo</span><span class="menu-item-desc">Bisque de langostinos, espuma de coco, aceite de cilantro, crutones de ajo</span></div></div>
+          <span class="menu-item-price">$26.000</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu-content" id="principales">
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">01</span><div class="menu-item-inner"><span class="menu-item-name">Nebula Steak</span><span class="menu-item-desc">Lomo de res Black Angus al punto, salsa de maracuyá ahumada, papas galaxy al carbón</span></div></div>
+          <span class="menu-item-price">$52.000</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">02</span><div class="menu-item-inner"><span class="menu-item-name">Risotto Saturno</span><span class="menu-item-desc">Risotto cremoso de funghi porcini, anillo de reducción de vino tinto, parmesano 24 meses</span></div></div>
+          <span class="menu-item-price">$38.000</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">03</span><div class="menu-item-inner"><span class="menu-item-name">Salmón Aurora</span><span class="menu-item-desc">Filete de salmón noruego, costra de hierbas, purée de coliflor, emulsión de limón</span></div></div>
+          <span class="menu-item-price">$44.000</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu-content" id="postres">
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">01</span><div class="menu-item-inner"><span class="menu-item-name">Eclipse Fondant</span><span class="menu-item-desc">Fondant de chocolate negro 72%, centro líquido de caramelo salado, helado de vainilla bourbon</span></div></div>
+          <span class="menu-item-price">$18.000</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">02</span><div class="menu-item-inner"><span class="menu-item-name">Galaxia de Frutos</span><span class="menu-item-desc">Panna cotta de vainilla, coulis de frutos rojos, crumble de almendra, flores comestibles</span></div></div>
+          <span class="menu-item-price">$16.000</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu-content" id="bebidas">
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">01</span><div class="menu-item-inner"><span class="menu-item-name">Cosmos Sour</span><span class="menu-item-desc">Pisco artesanal, jugo de maracuyá, jarabe de lavanda, clara de huevo</span></div></div>
+          <span class="menu-item-price">$24.000</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-left"><span class="menu-item-num">02</span><div class="menu-item-inner"><span class="menu-item-name">Nebula Mocktail</span><span class="menu-item-desc">Agua con gas, hibisco, jengibre fresco, lima, jarabe de agave — sin alcohol</span></div></div>
+          <span class="menu-item-price">$14.000</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section class="experience" id="experience">
+    <div class="exp-bg"></div>
+    <div class="section-tag reveal" style="margin-bottom: 4rem;">La experiencia</div>
+    <div class="exp-grid">
+      <div class="exp-item reveal">
+        <div class="exp-num">01</div>
+        <h3 class="exp-title">Ambiente inmersivo</h3>
+        <p class="exp-text">Luces programables, proyecciones estelares en el techo y una acústica diseñada para que cada mesa tenga su propio universo.</p>
+      </div>
+      <div class="exp-item reveal" style="transition-delay: 0.15s">
+        <div class="exp-num">02</div>
+        <h3 class="exp-title">Cocina de autor</h3>
+        <p class="exp-text">Ingredientes colombianos de productores locales, técnicas contemporáneas y una carta que cambia con las estaciones del año.</p>
+      </div>
+      <div class="exp-item reveal" style="transition-delay: 0.3s">
+        <div class="exp-num">03</div>
+        <h3 class="exp-title">Eventos privados</h3>
+        <p class="exp-text">Disponemos de salón privado para hasta 40 personas. Ideal para celebraciones, lanzamientos de producto y cenas corporativas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVACIONES -->
+  <section class="reservations" id="reservations">
+    <div class="res-content reveal">
+      <div class="section-tag">Reservaciones</div>
+      <h2>Asegura tu<br><em>mesa hoy</em></h2>
+      <p>Las mesas se agotan rápido, especialmente los fines de semana. Te recomendamos reservar con al menos 48 horas de anticipación.</p>
+      <div class="res-info">
+        <div class="res-info-item">
+          <div class="res-info-dot"></div>
+          <div><div class="res-info-label">Horario</div><div class="res-info-val">Martes a Domingo · 12:00pm – 11:00pm</div></div>
+        </div>
+        <div class="res-info-item">
+          <div class="res-info-dot"></div>
+          <div><div class="res-info-label">Dirección</div><div class="res-info-val">Calle 85 #15-32 · Chapinero, Bogotá</div></div>
+        </div>
+        <div class="res-info-item">
+          <div class="res-info-dot"></div>
+          <div><div class="res-info-label">WhatsApp</div><div class="res-info-val">+57 310 555 0192</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="res-cta reveal" style="transition-delay: 0.2s">
+      <button class="btn-whatsapp" id="btnWhatsapp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+          <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.859L.057 23.7a.75.75 0 00.92.92l5.841-1.476A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.698-.504-5.243-1.385l-.374-.217-3.876.98.998-3.762-.237-.389A9.961 9.961 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+        </svg>
+        Reservar por WhatsApp
+      </button>
+      <p class="res-cta-note">Te respondemos en menos de 10 minutos</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <div class="footer-brand">Nebula</div>
+      <p class="footer-tagline">Una experiencia gastronómica única en Bogotá. Donde la cocina y el cosmos se encuentran.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navegar</h4>
+      <ul>
+        <li><a href="#about">Nosotros</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#experience">Experiencia</a></li>
+        <li><a href="#reservations">Reservas</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Redes</h4>
+      <ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">TripAdvisor</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Nebula Grill · Bogotá, Colombia</p>
+      <p class="footer-credit">Diseñado y desarrollado por Raúl Chaparro · raulchape03@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
