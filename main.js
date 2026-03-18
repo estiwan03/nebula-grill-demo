@@ -61,7 +61,7 @@ document.querySelectorAll('.tab-btn').forEach(btn => {
 
 // === BOTON WHATSAPP ===
 // IMPORTANTE: Reemplaza 57XXXXXXXXXX con el numero real del restaurante (sin + ni espacios)
-const WHATSAPP_NUMBER = '57XXXXXXXXXX';
+const WHATSAPP_NUMBER = '573114938448';
 
 document.getElementById('btnWhatsapp').addEventListener('click', () => {
   const mensaje = 'Hola Nebula Grill! Quiero hacer una reserva. Por favor indicame disponibilidad. Gracias!';
